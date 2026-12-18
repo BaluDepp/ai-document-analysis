@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Which kind of task is predicting house prices?",
+    "answer_contains": "continuous number"
+  },
+  {
+    "question": "What is clustering used for in business?",
+    "answer_contains": "segmenting customers by buying behaviour"
+  },
+  {
+    "question": "How can I tell that a model is memorising noise?",
+    "answer_contains": "large gap between training accuracy and validation accuracy"
+  },
+  {
+    "question": "Why should I not keep checking the test set while developing?",
+    "answer_contains": "data leakage"
+  },
+  {
+    "question": "What does recall measure?",
+    "answer_contains": "share of actual positives"
+  },
+  {
+    "question": "When is accuracy misleading?",
+    "answer_contains": "one class is much rarer"
+  },
+  {
+    "question": "Which mistake is the worst in medical screening?",
+    "answer_contains": "sick patient is told they are healthy"
+  },
+  {
+    "question": "How does linear regression choose its line?",
+    "answer_contains": "sum of squared errors"
+  },
+  {
+    "question": "Which function turns a score into a probability in logistic regression?",
+    "answer_contains": "sigmoid function"
+  },
+  {
+    "question": "How does a random forest reduce variance?",
+    "answer_contains": "random subsets of the features"
+  },
+  {
+    "question": "Why does k-nearest neighbours need scaled features?",
+    "answer_contains": "features on large scales can dominate"
+  },
+  {
+    "question": "How do I choose the number of clusters in k-means?",
+    "answer_contains": "elbow method"
+  },
+  {
+    "question": "What happens if the learning rate is too big?",
+    "answer_contains": "bounce around or diverge"
+  },
+  {
+    "question": "Why do neural networks need non-linear activations?",
+    "answer_contains": "collapse into a single linear transformation"
+  },
+  {
+    "question": "Which regularisation performs feature selection?",
+    "answer_contains": "shrink some coefficients exactly to zero"
+  },
+  {
+    "question": "What is stratified cross-validation?",
+    "answer_contains": "class proportions the same in every fold"
+  },
+  {
+    "question": "Do tree models need feature scaling?",
+    "answer_contains": "do not need scaling"
+  },
+  {
+    "question": "What should numeric missing values be filled with?",
+    "answer_contains": "fill numeric gaps with the median"
+  },
+  {
+    "question": "What kind of error is called bias?",
+    "answer_contains": "error that comes from wrong assumptions"
+  },
+  {
+    "question": "How is the similarity between two embeddings measured?",
+    "answer_contains": "cosine similarity"
+  },
+  {
+    "question": "Why do neighbouring chunks overlap?",
+    "answer_contains": "stops a sentence from being lost at a boundary"
+  },
+  {
+    "question": "What problem does RAG help reduce?",
+    "answer_contains": "reduces hallucination"
+  },
+  {
+    "question": "How is boosting different from bagging?",
+    "answer_contains": "concentrating on the mistakes"
+  },
+  {
+    "question": "How can I deal with a rare minority class?",
+    "answer_contains": "oversampling it"
+  },
+  {
+    "question": "What does an AUC of 0.5 mean?",
+    "answer_contains": "no better than random guessing"
+  },
+  {
+    "question": "Which tuning method can be faster when few settings matter?",
+    "answer_contains": "random search samples combinations at random"
+  },
+  {
+    "question": "What does principal component analysis do?",
+    "answer_contains": "compresses many features into a few"
+  },
+  {
+    "question": "What is dropout in a neural network?",
+    "answer_contains": "randomly switches off units during training"
+  },
+  {
+    "question": "How is the F1 score defined?",
+    "answer_contains": "harmonic mean of precision and recall"
+  },
+  {
+    "question": "Which numbers are needed to compute classification metrics?",
+    "answer_contains": "true positives, false positives, true negatives and false negatives"
+  }
+]

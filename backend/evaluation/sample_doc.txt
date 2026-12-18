@@ -1,0 +1,76 @@
+Machine Learning Basics: A Short Study Guide
+
+1. What is machine learning
+Machine learning is a field of computer science in which programs improve their performance on a task by learning patterns from data instead of following hand-written rules. A model is the mathematical function that is produced by training. Training means adjusting the parameters of the model so that its predictions match known examples as closely as possible.
+
+2. Supervised learning
+In supervised learning every training example comes with a label, and the model learns to map inputs to those labels. Predicting house prices is a regression task because the output is a continuous number. Detecting spam email is a classification task because the output is a category.
+
+3. Unsupervised learning
+Unsupervised learning works on data that has no labels and tries to discover hidden structure. Clustering groups similar items together, for example segmenting customers by buying behaviour. Dimensionality reduction, such as principal component analysis, compresses many features into a few while keeping most of the variance.
+
+4. Overfitting and underfitting
+Overfitting happens when a model memorises the noise in the training data and therefore performs badly on new data. Underfitting happens when a model is too simple to capture the real pattern, so it performs badly even on the training data. A large gap between training accuracy and validation accuracy is the usual warning sign of overfitting.
+
+5. Train, validation and test sets
+Data is normally split into a training set, a validation set and a test set. The validation set is used to tune hyperparameters, while the test set is kept untouched until the very end to give an honest estimate of real-world performance. Using the test set repeatedly during development causes data leakage and gives overly optimistic results.
+
+6. Accuracy, precision, recall and F1
+Accuracy is the share of all predictions that are correct, but it is misleading when one class is much rarer than the other. Precision is the share of predicted positives that are truly positive. Recall is the share of actual positives that the model manages to find. The F1 score is the harmonic mean of precision and recall, and it is useful when both kinds of error matter.
+
+7. The confusion matrix
+A confusion matrix is a table that counts true positives, false positives, true negatives and false negatives. From these four numbers all the common classification metrics can be calculated. A false negative in medical screening means a sick patient is told they are healthy, which is usually the most costly mistake.
+
+8. Linear regression
+Linear regression fits a straight line, or a flat plane in higher dimensions, through the data by minimising the sum of squared errors. The coefficients tell how much the prediction changes when one feature increases by one unit. The method assumes a roughly linear relationship between the features and the target.
+
+9. Logistic regression
+Despite its name, logistic regression is a classification algorithm. It passes a weighted sum of the features through the sigmoid function, which squeezes any number into a probability between zero and one. A common default is to predict the positive class when that probability is above 0.5.
+
+10. Decision trees and random forests
+A decision tree splits the data again and again using simple yes or no questions about the features, until the leaves are mostly pure. Single trees overfit easily. A random forest trains many trees on random samples of the data and random subsets of the features, then averages their votes, which greatly reduces variance.
+
+11. K-nearest neighbours
+The k-nearest neighbours algorithm classifies a new point by looking at the k closest training points and taking a majority vote. It has no real training phase, so all the work happens at prediction time. Because it relies on distance, features on large scales can dominate the result unless they are scaled first.
+
+12. K-means clustering
+K-means clustering divides the data into k groups by repeatedly assigning each point to the nearest centroid and then moving each centroid to the mean of its points. The number of clusters must be chosen in advance. The elbow method plots the within-cluster error against k and picks the point where the curve bends.
+
+13. Gradient descent
+Gradient descent minimises the loss function by repeatedly moving the parameters a small step in the direction that reduces the loss fastest. The learning rate controls the size of each step. If the learning rate is too large the loss can bounce around or diverge, and if it is too small training becomes painfully slow.
+
+14. Neural networks
+A neural network is built from layers of simple units, and each unit computes a weighted sum of its inputs followed by an activation function. Without non-linear activation functions such as ReLU a stack of layers would collapse into a single linear transformation. Backpropagation uses the chain rule to calculate how much each weight contributed to the error.
+
+15. Regularisation
+Regularisation discourages a model from becoming too complex by adding a penalty to the loss. L1 regularisation, also called lasso, can shrink some coefficients exactly to zero and so performs feature selection. L2 regularisation, also called ridge, shrinks all coefficients smoothly but rarely makes them exactly zero. Dropout is a related trick for neural networks that randomly switches off units during training.
+
+16. Cross-validation
+In k-fold cross-validation the data is divided into k parts, and the model is trained k times, each time holding out a different part for validation. The average score across the folds is a more stable estimate than a single split. Stratified folds keep the class proportions the same in every fold.
+
+17. Feature scaling
+Many algorithms work better when features have a similar range. Standardisation rescales a feature to have zero mean and unit variance, while min-max scaling squeezes values into the range from zero to one. Tree-based models do not need scaling because they only compare values within a single feature.
+
+18. Missing values
+Real datasets nearly always contain missing values. Simple fixes are to fill numeric gaps with the median, which is robust to outliers, and to fill categorical gaps with the most frequent category. It is important to learn these fill values from the training set only and then reuse them on the test set.
+
+19. The bias and variance trade-off
+Bias is the error that comes from wrong assumptions in a model, and variance is the error that comes from being too sensitive to the particular training sample. Simple models tend to have high bias and low variance, while very flexible models tend to have low bias and high variance. The goal is to find the level of complexity where the total error is lowest.
+
+20. Text embeddings
+A text embedding turns a sentence into a list of numbers so that sentences with similar meaning end up close together in vector space. Closeness is usually measured with cosine similarity, which compares the angle between two vectors and ignores their length. Embeddings make it possible to search by meaning instead of by exact keywords.
+
+21. Retrieval-augmented generation
+Retrieval-augmented generation, or RAG, first retrieves the passages of a document that are most relevant to a question and then gives only those passages to a language model. This keeps answers grounded in the source and reduces hallucination. Documents must be cut into chunks before they are embedded, and a small overlap between neighbouring chunks stops a sentence from being lost at a boundary.
+
+22. Ensemble methods
+Ensemble methods combine several models to get a better prediction than any single one. Bagging trains models in parallel on random samples and averages them. Boosting trains models one after another, with each new model concentrating on the mistakes of the previous ones, and gradient boosting is a popular example.
+
+23. Class imbalance
+When one class is far more common than another, a model can reach high accuracy by always predicting the majority class. Remedies include collecting more data from the minority class, oversampling it, giving it a higher weight in the loss, or using metrics such as recall and the area under the precision-recall curve.
+
+24. The ROC curve
+The ROC curve plots the true positive rate against the false positive rate as the decision threshold is varied. The area under this curve, called AUC, summarises how well the model separates the two classes, where 0.5 means no better than random guessing and 1.0 means perfect separation.
+
+25. Hyperparameter tuning
+Hyperparameters are settings chosen before training, such as the number of trees or the learning rate. Grid search tries every combination from a fixed list, while random search samples combinations at random and often finds good settings faster when only a few hyperparameters really matter.

@@ -1,0 +1,2 @@
+# Optional: better semantic search (neural embeddings, runs locally, ~130 MB model download on first use)
+fastembed>=0.3

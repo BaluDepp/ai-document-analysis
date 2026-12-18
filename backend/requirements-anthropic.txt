@@ -1,0 +1,2 @@
+# Only needed if you choose AI_PROVIDER=anthropic (paid)
+anthropic>=0.40
